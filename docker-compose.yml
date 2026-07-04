@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: toy-postgres
+    environment:
+      POSTGRES_DB: toy_library
+      POSTGRES_PASSWORD: toy
+      POSTGRES_USER: postgres
+    ports:
+      - "5432:5432"
